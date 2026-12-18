@@ -88,18 +88,6 @@ CRUD de tareas
 Protección de rutas
 Base de datos MySQL
 Plantillas dinámicas con Handlebars
-🖼️ Capturas del sistema
-Login
-
-Agregar captura aquí
-
-Panel principal
-
-Agregar captura aquí
-
-Gestión de tareas
-
-Agregar captura aquí
 
 📚 Objetivo del proyecto
 
